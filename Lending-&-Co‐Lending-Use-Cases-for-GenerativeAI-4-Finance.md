@@ -16,13 +16,13 @@
 
 # Credit Management
 * Credit Manager Co-pilot to design a credit policy and predict its outcome. Cuts down cycle from years to minutes
-* Borrowing
+# Borrowing
 * AI financial advisor for Small Business owners. Suggests which source to use, when to borrow money and from who and how to do that at lowest prices.
 * AI Co-Pilot for Chief Financial Officer Large Enterprises. Suggests how to increase profits, cash management & liquidity prediction and reduce cost of funds.
 * AI Co-Pilot for Chief Financial Officer to increase profit by deploying free cash. Assists in cash management, illiquidity based on future and suggests pro-active actions.
 #Supply chain finance
-* AI financial advisor for Small Business owners to get off-balance sheet funding & access alternate financing sources based on transaction data about sales and more.
 
-* AI Co-Pilot for Chief Financial Officer Large Enterprises. Helps them get access to multiple banks offering supply chain finance. Suggests the best prices and match for multiple segments and help borrow at minimum interest rate and get off-balance sheet funding.
-
-* AI Co-Pilot for Chief Financial Officer Large Enterprises. Suggests how to increase profits, cash management & liquidity prediction and reduce cost of funds.
+# Supply Chain Finance
+* AI financial advisor to get off-balance sheet funding & access alternate financing at optimal price quickly.
+* AI Co-Pilot to manage operations across Supply-Chain-Finance through multiple banks & manage liquidity cash.
+* AI Co-Pilot for Chief Experience officer which suggests how to increase sales, profits, reduce cost of funds & plan production through supply chain finance.
