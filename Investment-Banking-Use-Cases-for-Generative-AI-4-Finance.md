@@ -10,13 +10,19 @@
 - Convert your emails to be searchable knowledge base
 - Troubleshoot production issues with queries such as "What was the latency in the Order Management System at 10.30:04"
       Or "Has there been a similar issue in last 10 days where the trade failed"
+- Proprietary AI Co-Pilot for programmers that provide code suggestions from existing code & best practices
 
-## Advanced Use Cases (Vaayushop team has been working on some of these in context of Lending and is in initial stages of designing & prototyping) 
-- Search in humanized languages on your organizational data(Databases, Sharepoint, Conflences)
+## Advance Use Cases 
+### (Vaayushop team has been working on some of below use cases which intersect with Lending. Development is in various stages of designing & prototyping)
+- Search in humanized languages on your organizational data(Databases, Sharepoint, Confulence, JIRA & more)
 - Monetize your systems for lending or to other industries.
-- Monetize by creating your own proprietory Large Language Model based on financial and trading news to be used internally or commercialized to external clients
--  Create your proprietory financial data based foundational model. Like GPT models work on audio text, video - this model works for financial data & decsion making
-- Adapt investment banking systems with Generative AI 4 Finance for Invoice Exchange & Supply chain Finance to create world's most advanced Invoice Exchange. 
+- Monetize by creating your own proprietary Large Language Model based on financial and trading news to be used internally or commercialize some parts to external clients
+
+### Create your proprietary financial data based foundational model
+-  Create your proprietary financial data based foundational model. Like GPT models work on audio text, video - this model works for financial data & decision making
+
+### Monetizing & democratizing investment banking systems for Invoice Exchange & Supply chain Finance
+- Adapt investment banking systems with Generative AI 4 Finance to create world's most advanced Invoice Exchange. 
 - Read Related 
-      [Mastercard partners with M1Exchange] (https://www.mastercard.com/news/ap/en-in/newsroom/press-releases/en-in/2023/april/mastercard-collaborates-with-m1xchange-to-roll-out-digital-invoice-discounting-solution-for-fpos-and-agri-msmes-via-farm-pass/)
-      [Barclays & Santander invest in MarketInvoice] (https://www.cnbc.com/2019/01/21/barclays-and-santander-back-marketinvoice-funding.html/)
+   - [Mastercard Partners with Invoice Exchange M1Exchange](https://www.mastercard.com/news/ap/en-in/newsroom/press-releases/en-in/2023/april/mastercard-collaborates-with-m1xchange-to-roll-out-digital-invoice-discounting-solution-for-fpos-and-agri-msmes-via-farm-pass/)
+   - [Barclays & Santander invest in MarketInvoice](https://www.cnbc.com/2019/01/21/barclays-and-santander-back-marketinvoice-funding.html/)
